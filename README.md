@@ -1,1 +1,8 @@
-# Excel-Data-Analysis-
+# Data Analysis in Excel
+## Assignment 1:Data Exploration 
+- Data Exploration in excel
+- Used Excel Function
+
+## Assignment 2:Data Cleaning
+  - Data Exploration in Excel
+  - Used Excel Function
