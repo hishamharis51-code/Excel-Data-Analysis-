@@ -6,3 +6,6 @@
 ## Assignment 2:Data Cleaning
   - Data Exploration in Excel
   - Used Excel Function
+
+## Out put
+[](Images/1317562.jpeg)
