@@ -4,8 +4,9 @@
 - Used Excel Function
 
 ## Assignment 2:Data Cleaning
-  - Data Exploration in Excel
-  - Used Excel Function
-
-## Out put
-[](Images/1317562.jpeg)
+  -  Handling Missing Values
+  -  Correcting Inconsistent Data
+  -  Removing Duplicates
+  -  Splitting and Merging Data
+  -  Number Formatting
+  -  Conditional Formatting
