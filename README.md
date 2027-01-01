@@ -3,7 +3,7 @@
 - Data Exploration in excel
 - Used Excel Function
 
-## Assignment 2:Data Cleaning
+## Assignment 2:Data Cleaning And Tansformation
   -  Handling Missing Values
   -  Correcting Inconsistent Data
   -  Removing Duplicates
